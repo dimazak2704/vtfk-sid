@@ -8,6 +8,8 @@ use sha2::{Digest, Sha256};
 // Модулі ядра. Їхні функції поки викликають лише тести, а main підключить їх у ЛР7.
 #[allow(dead_code)]
 pub mod logscan;
+#[allow(dead_code)]
+pub mod guard;
 
 // Джерело сіда: у бою це том місії з ЛР3, у тестах мок.
 trait DataSource {
